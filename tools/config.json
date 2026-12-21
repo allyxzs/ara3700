@@ -1,0 +1,33 @@
+{
+ "n": 3700,
+ "name": "Calendars & Months Cycle Planner",
+ "function": "plans cycles over calendar months from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#38bdf8",
+ "layout": "dial",
+ "port": 37000,
+ "defaults": [
+  365.0,
+  30.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  12.17,
+  368.0,
+  383.0,
+  52.57
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"24\" width=\"84\" height=\"78\" rx=\"8\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/><path d=\"M18 48 H102 M40 14 V34 M80 14 V34\" stroke=\"#38bdf8\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"70\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"66\" cy=\"70\" r=\"7\" fill=\"#38bdf8\" opacity=\".6\"/><circle cx=\"54\" cy=\"88\" r=\"7\" fill=\"#38bdf8\" opacity=\".8\"/></svg>"
+}
