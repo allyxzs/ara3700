@@ -1,0 +1,10 @@
+name: ara3700
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Calendars & Months Cycle Planner — plans cycles over calendar months from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync) (ARA 3700, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3700:
+    main: src/main.cr
